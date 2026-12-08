@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Александр",
+      "surname": "Смирнов",
+      "email": "a.smirnov@example.com",
+      "age": 28
+    },
+    {
+      "id": 2,
+      "name": "Елена",
+      "surname": "Козлова",
+      "email": "elena.kozlova95@example.com",
+      "age": 31
+    },
+    {
+      "id": 3,
+      "name": "Дмитрий",
+      "surname": "Волков",
+      "email": "d.volkov@example.org",
+      "age": 22
+    },
+    {
+      "id": 4,
+      "name": "Анна",
+      "surname": "Морозова",
+      "email": "anna.morozova@example.net",
+      "age": 35
+    },
+    {
+      "id": 5,
+      "name": "Сергей",
+      "surname": "Новиков",
+      "email": "s.novikov@example.com",
+      "age": 41
+    }
+  ]
+}
