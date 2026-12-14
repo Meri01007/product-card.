@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Симулятор</title>
+    <link rel="stylesheet" href="async.css" />
+  </head>
+  <body>
+    <div class="loading">Данные загружаются...</div>
+    <div class="loading_off button-controls">
+      <button class="delete-allcards">Удалить все карточки</button>
+      <button class="delete-certaincard">
+        Удалить определённую карточку
+        <input type="number" placeholder="Введите номер" class="delete-input" />
+      </button>
+      <button class="return-allcards">Вернуть все карточки</button>
+    </div>
+    <div class="message"></div>
+    <div class="users"></div>
+    <template class="users__template">
+      <div class="user-card">
+        <span class="user-info user-id"></span>
+        <span class="user-info user-name"></span>
+        <span class="user-info user-surname"></span>
+        <span class="user-info user-email"></span>
+        <span class="user-info user-age"></span>
+      </div>
+    </template>
+
+    <script src="async.js" type="module"></script>
+  </body>
+</html>
